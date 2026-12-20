@@ -1,6 +1,6 @@
-# Shahnawaj Ahmad
+**Shahnawaj Ahmad**
 
-### Market Research Professional | Project Operations | Dashboard & Web Development
+**Market Research Professional | Project Operations | Dashboard & Web Development**
 
 Welcome to my GitHub profile! 👋
 
@@ -8,7 +8,7 @@ I'm a market research professional with experience in survey operations, project
 
 ---
 
-## 👨‍💻 About Me
+**👨‍💻 About Me**
 
 - 💼 Experience in market research and survey operations.
 - 📊 Interested in data management, dashboards, and business intelligence.
@@ -19,9 +19,9 @@ I'm a market research professional with experience in survey operations, project
 
 ---
 
-## 🚀 Featured Projects
+**🚀 Featured Projects**
 
-### 1. DashPilot Proxy Generator
+ **1. DashPilot Proxy Generator**
 
 A web-based proxy generation application developed under my DashPilot brand.
 
@@ -29,7 +29,7 @@ A web-based proxy generation application developed under my DashPilot brand.
 - Technologies: HTML, CSS, JavaScript, Supabase.
 - 🌐 [**Explore DashPilot Proxy Generator**](https://iamshahnawaj.github.io/proxygenerator/)
 
-### 2. DataFormat
+  **2. DataFormat**
 
 A web-based project focused on data formatting and practical data-related workflows.
 
@@ -38,7 +38,7 @@ A web-based project focused on data formatting and practical data-related workfl
 
 ---
 
-## 🛠️ Technical Skills & Interests
+  **🛠️ Technical Skills & Interests**
 
 **Web Development**
 
@@ -64,7 +64,7 @@ A web-based project focused on data formatting and practical data-related workfl
 
 ---
 
-## 🤝 Let's Connect
+ **🤝 Let's Connect**
 
 - 💻 **GitHub:** [@iamshahnawaj](https://github.com/iamshahnawaj)
 - 📸 **Instagram:** [@dashpilot.studio](https://instagram.com/dashpilot.studio)
@@ -72,6 +72,6 @@ A web-based project focused on data formatting and practical data-related workfl
 
 ---
 
-### Thanks for visiting my profile! 👋
+**Thanks for visiting my profile! 👋**
 
 Feel free to explore my repositories and projects. I'm always interested in learning, building, and exploring new opportunities.
