@@ -1,57 +1,77 @@
-Hi, I'm Shahnawaj Ahmad 👋
+# Shahnawaj Ahmad
 
-Market Research Professional | Dashboard Development | Automation
+### Market Research Professional | Project Operations | Dashboard & Web Development
 
-Welcome to my GitHub profile!
+Welcome to my GitHub profile! 👋
 
-I'm a Market Research Professional with experience in survey operations, project coordination, data quality management, and team leadership. Alongside my professional work, I enjoy building practical web-based tools and solutions that simplify everyday workflows.
+I'm a market research professional with experience in survey operations, project coordination, quality management, and team leadership. I also enjoy developing practical web-based tools and dashboards that simplify business workflows and everyday tasks.
 
-👨‍💻 About Me
+---
 
-💼 Experienced in market research and survey operations.
+## 👨‍💻 About Me
 
-📊 Interested in dashboards, data management, and automation.
+- 💼 Experience in market research and survey operations.
+- 📊 Interested in data management, dashboards, and business intelligence.
+- 💻 Building practical web-based applications and tools.
+- ⚙️ Exploring workflow automation and technology-driven solutions.
+- 🚀 Interested in combining business operations with technology.
+- 📍 Delhi, India.
 
-🛠️ Building practical web-based tools and projects.
+---
 
-🚀 Exploring ways to improve workflows through technology.
+## 🚀 Featured Projects
 
-📍 Based in Delhi, India.
+### 1. DashPilot Proxy Generator
 
-🚀 Featured Projects
+A web-based proxy generation application developed under my DashPilot brand.
 
-1. DashPilot Proxy Generator
+- Focus: Proxy generation and application management.
+- Technologies: HTML, CSS, JavaScript, Supabase.
+- 🌐 [**Explore DashPilot Proxy Generator**](https://iamshahnawaj.github.io/proxygenerator/)
 
-A web-based proxy generation project developed under the DashPilot brand.
+### 2. DataFormat
 
-Project: Proxy Generator
+A web-based project focused on data formatting and practical data-related workflows.
 
-Website: [Visit DashPilot Proxy Generator](https://iamshahnawaj.github.io/proxygenerator/)
+- Focus: Data formatting.
+- 🌐 [**Explore DataFormat**](https://iamshahnawaj.github.io/dataformat/)
 
-2. DataFormat
+---
 
-A web-based project focused on data formatting.
+## 🛠️ Technical Skills & Interests
 
-Website: [Visit DataFormat](https://iamshahnawaj.github.io/dataformat/)
+**Web Development**
 
-🧰 Areas of Interest
+- Dashboard Development
 
-Web Development
+- Workflow Automation
 
-Dashboard Development
+**Tools & Platforms**
 
-Workflow Automation
+- Data Management
 
-Data Management
+- Market Research Operations
 
-Market Research Operations
+- Survey Data Quality
 
-Survey Data Quality
+**Professional Expertise**
 
-🤝 Let's Connect
+- Market Research Operations
+- Survey Project Coordination
+- Data Quality Management
+- Team Leadership
+- Workflow Management
 
-💻 GitHub: [@iamshahnawaj](https://github.com/iamshahnawaj)
-📸 Instagram: [@dashpilot.studio](https://instagram.com/dashpilot.studio)
-🌐 Portfolio: [Visit My Website](https://iamshahnawaj.github.io/)
+---
 
-⭐ Thanks for visiting my profile! Feel free to explore my projects and repositories.
+## 🤝 Let's Connect
+
+- 💻 **GitHub:** [@iamshahnawaj](https://github.com/iamshahnawaj)
+- 📸 **Instagram:** [@dashpilot.studio](https://instagram.com/dashpilot.studio)
+- 🌐 **Portfolio:** [Visit My Website](https://iamshahnawaj.github.io/)
+
+---
+
+### Thanks for visiting my profile! 👋
+
+Feel free to explore my repositories and projects. I'm always interested in learning, building, and exploring new opportunities.
