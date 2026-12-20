@@ -1,4 +1,4 @@
-**Shahnawaj Ahmad**
+### Shahnawaj Ahmad
 
 **Market Research Professional | Project Operations | Dashboard & Web Development**
 
